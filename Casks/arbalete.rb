@@ -1,6 +1,6 @@
 cask "arbalete" do
-  version "0.9.1"
-  sha256 "60ea43f625314e9d5f5c1e119db31e479cb534548dfe477aa8583bbd126f48e6"
+  version "0.10.0"
+  sha256 "272818bd679e3a6c92853de12311952710012a033134889ad9c467cedf0f1170"
 
   url "https://github.com/amenophis/arbalete/releases/download/v#{version}/Arbalete-#{version}-arm64.dmg"
   name "Arbalete"
@@ -11,7 +11,7 @@ cask "arbalete" do
   auto_updates true
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Arbalete.app"
 
