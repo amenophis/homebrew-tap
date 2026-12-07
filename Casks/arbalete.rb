@@ -1,6 +1,6 @@
 cask "arbalete" do
-  version "0.10.0"
-  sha256 "272818bd679e3a6c92853de12311952710012a033134889ad9c467cedf0f1170"
+  version "0.10.1"
+  sha256 "c27cc5eddbfc6fba9d840ae92eb9449ee9b8c09d6d50a22ff0c58648f4bce4cc"
 
   url "https://github.com/amenophis/arbalete/releases/download/v#{version}/Arbalete-#{version}-arm64.dmg"
   name "Arbalete"
